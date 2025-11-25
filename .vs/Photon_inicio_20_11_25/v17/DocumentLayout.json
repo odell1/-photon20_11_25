@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lledo\\Downloads\\2_10_25\\Photon_inicio_20_11_25\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBD7D0C-F488-A19B-E679-A2966A6F245D}|Assembly-CSharp.csproj|c:\\users\\lledo\\downloads\\2_10_25\\photon_inicio_20_11_25\\assets\\scripts\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBD7D0C-F488-A19B-E679-A2966A6F245D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\lledo\\Downloads\\2_10_25\\Photon_inicio_20_11_25\\Assets\\Scripts\\Connection.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Connection.cs",
+              "ToolTip": "C:\\Users\\lledo\\Downloads\\2_10_25\\Photon_inicio_20_11_25\\Assets\\Scripts\\Connection.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Connection.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAlwC4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T16:40:03.736Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
