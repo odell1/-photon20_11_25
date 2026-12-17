@@ -4,5 +4,12 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Cortinilla.unity
+    guid: bc1b860e4ee83984097c1d10d8ba4e84
+  - enabled: 1
+    path: Assets/Scenes/Pelotas.unity
+    guid: b2b246365f9483c51a675e777381a665
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
